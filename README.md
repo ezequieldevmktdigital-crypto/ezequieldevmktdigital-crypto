@@ -4,7 +4,7 @@ Cibersegurança e agentes de IA. laboratórios práticos em Python — agentes c
 
 ![Matrix](https://i.gifer.com/origin/e9/e9329b236da049a682773a98868ba2c1_w200.gif)
 
-## Projetos
+## Atividades
 
 - **Agentes de IA locais** — LangGraph, PydanticAI, Agents SDK e CrewAI rodando com Ollama (`qwen2.5:7b`) no Google Colab
 - **Segurança de agentes** — isolamento por cliente, travas determinísticas fora do modelo, defesa contra prompt injection e SQL gerado por IA
