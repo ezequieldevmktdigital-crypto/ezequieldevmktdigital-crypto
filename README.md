@@ -3,4 +3,5 @@
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kalilinux/kalilinux-original.svg" width="50px">                               <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ubuntu/ubuntu-original.svg" width="50px"> 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-plain.svg" width="50px">                                             <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ollama/ollama-original.svg" width="50px">
 
+![ezequieldevmktdigital-crypto GitHub stats](https://github-readme-stats.vercel.app/api?username=ezequieldevmktdigital-crypto&show_icons=true&theme=radical)
 
