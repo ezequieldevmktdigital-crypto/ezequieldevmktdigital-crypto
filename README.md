@@ -1,4 +1,4 @@
-# Olá 🤖
+# bonjour cheri 🤖
 
 Cibersegurança e agentes de IA. laboratórios práticos em Python — agentes com modelo local, defesas no código e segurança aplicada.
 
