@@ -5,3 +5,5 @@
 
 ![ezequieldevmktdigital-crypto GitHub stats](https://github-readme-stats.vercel.app/api?username=ezequieldevmktdigital-crypto&show_icons=true&theme=radical)
 
+[![Ishan's GitHub stats](https://beautiful-github-homepage.vercel.app/api?username=ezequieldevmktdigital-crypto)]
+
