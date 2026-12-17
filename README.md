@@ -1,6 +1,6 @@
-# Olá, eu sou o Ezequiel 👋
+# Olá 🤖
 
-Estudante de cibersegurança e agentes de IA. Construo laboratórios práticos em Python — agentes com modelo local, defesas no código e segurança aplicada — e registro cada teste com o resultado obtido.
+Cibersegurança e agentes de IA.laboratórios práticos em Python — agentes com modelo local, defesas no código e segurança aplicada.
 
 ![Matrix](https://i.gifer.com/origin/e9/e9329b236da049a682773a98868ba2c1_w200.gif)
 
