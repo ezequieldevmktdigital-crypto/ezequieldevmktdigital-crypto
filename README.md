@@ -11,7 +11,7 @@ Cibersegurança aplicada em agentes de IA, laboratórios práticos em Python —
 
 ![Top Langs](https://beautiful-github-homepage.vercel.app/api/top-langs/?username=ezequieldevmktdigital-crypto&layout=compact)
 
-## Atividades
+## Em rotação 
 
 - **Agentes de IA locais** — LangGraph, PydanticAI, Agents SDK e CrewAI rodando com Ollama (`qwen2.5:7b`) no Google Colab
 - **Segurança de agentes** — isolamento por cliente, travas determinísticas fora do modelo, defesa contra prompt injection e SQL gerado por IA
