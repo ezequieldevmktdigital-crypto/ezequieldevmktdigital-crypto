@@ -7,7 +7,7 @@ Cibersegurança aplicada em agentes de IA, laboratórios práticos em Python —
 
 ## Tools
 
- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" width="50px"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecolab/googlecolab-original.svg" width="50px"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ollama/ollama-original.svg" width="50px">
+ <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" width="50px"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecolab/googlecolab-original.svg" width="50px"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ollama/ollama-original.svg" width="50px"> <img sec="https://th.bing.com/th/id/OIP.tpRpE67uWmv6uc1StpHSnwHaHa?w=156&h=180&c=7r=0o=7dpr=1.5pid=1.7rm=3" width="50px">
 
 ![Top Langs](https://beautiful-github-homepage.vercel.app/api/top-langs/?username=ezequieldevmktdigital-crypto&layout=compact)
 
