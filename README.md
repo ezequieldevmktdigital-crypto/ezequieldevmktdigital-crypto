@@ -28,6 +28,7 @@ Cibersegurança aplicada em agentes de IA, laboratórios práticos em Python —
 - **Computação em nuvem OCI** - A Oracle Cloud VM Always Free al Infrastructure treinamento e execução de modelos de IA
 
   ## Business Intelligence (BI)
+  **Big data & analytic cloud solutions**
 - **Aplicações empresariais SaaS** - Softwares de gestão Oracle Cloud at ERP, HCM e cliente/CX e NetSuite.
 
 > [!NOTE]
