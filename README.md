@@ -1,6 +1,6 @@
 # bonjour cheri 🤖
 
-Cibersegurança aplicada em agentes de IA, laboratórios práticos em Python — agentes com modelo local, defesas no código e segurança aplicada.
+Cibersegurança aplicada em agentes de IA, laboratórios práticos em Python — agentes com modelo local, defesas no código e segurança aplicada em ollama.
 
 ![Matrix](https://media.giphy.com/media/d2YYzi8hGe3EZkB2/giphy.gif)
 ---------
