@@ -1,6 +1,6 @@
 # bonjour cheri 🤖
 
-Cibersegurança aplicada em agentes de IA, laboratórios práticos em Python — agentes com modelo local, defesas no código e segurança aplicada em ollama.
+Laboratórios aplicado em agentes de IA, em Python — agentes com modelo local, defesas no código e segurança aplicada em ollama.
 
 ![Matrix](https://media.giphy.com/media/d2YYzi8hGe3EZkB2/giphy.gif)
 ---------
@@ -14,11 +14,11 @@ Cibersegurança aplicada em agentes de IA, laboratórios práticos em Python —
 
 ![Top Langs](https://beautiful-github-homepage.vercel.app/api/top-langs/?username=ezequieldevmktdigital-crypto&layout=compact) ![global](https://media0.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3dmUwbHlpY2U3ZTFmbGdjcGEyNG1ydmg4dG16aGJzbWk2anN5M3lsNCZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/xsCevAab5ufj37BeGR/200.webp)
 
-## CyberSec 
+## DevSecOps 
 
-  **Cibersegurança** — laboratórios em Kali Linux, análise de rede com Nmap, Wireshark, TcpDump, Netcat e simulações defensivas
+  **Kalilinux** — laboratórios em Kali Linux, análise de rede com Nmap, Wireshark, TcpDump, Netcat e simulações defensivas
   
-  **Cibersegurança de agentes** — isolamento por cliente, travas determinísticas do modelo, defesa contra prompt injection e SQL gerado por IA
+  **AgentSecAI** — isolamento por cliente, travas determinísticas do modelo, defesa contra prompt injection e SQL gerado por IA
   
   ---------
   ## Machine Learning
