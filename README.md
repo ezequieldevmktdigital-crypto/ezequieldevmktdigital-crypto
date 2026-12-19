@@ -15,9 +15,12 @@ Cibersegurança aplicada em agentes de IA, laboratórios práticos em Python —
 ![Top Langs](https://beautiful-github-homepage.vercel.app/api/top-langs/?username=ezequieldevmktdigital-crypto&layout=compact) ![global](https://media0.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3dmUwbHlpY2U3ZTFmbGdjcGEyNG1ydmg4dG16aGJzbWk2anN5M3lsNCZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/xsCevAab5ufj37BeGR/200.webp)
 
 ## Cybersec 
+
   **Cibersegurança prática** — laboratórios em Kali Linux, análise de rede com Nmap, Wireshark, TcpDump, Netcat e simulações defensivas
+  
   **Segurança de agentes** — isolamento por cliente, travas determinísticas fora do modelo, defesa contra prompt injection e SQL gerado por IA
   ---------
+  
   **Em rotação:**
 - **Agentes de IA locais** — LangGraph, PydanticAI, Agents SDK e CrewAI rodando com Ollama (`qwen2.5:7b`) no Google Colab
 - **Computação em nuvem OCI** - A Oracle Cloud VM Always Free al Infrastructure treinamento e execução de modelos de IA
