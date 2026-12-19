@@ -16,9 +16,10 @@ Cibersegurança aplicada em agentes de IA, laboratórios práticos em Python —
 
 ## Cybersec 
 
-  **Cibersegurança prática** — laboratórios em Kali Linux, análise de rede com Nmap, Wireshark, TcpDump, Netcat e simulações defensivas
+  **Cibersegurança prática** — **laboratórios em Kali Linux, análise de rede com Nmap, Wireshark, TcpDump, Netcat e simulações defensivas**
   
-  **Segurança de agentes** — isolamento por cliente, travas determinísticas fora do modelo, defesa contra prompt injection e SQL gerado por IA
+  **Segurança de agentes** — isolamento por cliente, travas determinísticas do modelo, defesa contra prompt injection e SQL gerado por IA
+  
   ---------
   
   **Em rotação:**
