@@ -24,7 +24,7 @@ Cibersegurança aplicada em agentes de IA, laboratórios práticos em Python —
   ## Machine Learning
 
   **Autonomous Agents (LLMs), AI Generative, Agents AI**
-- **Agentes de IA locais** — LangGraph, PydanticAI, Agents SDK e CrewAI rodando com Ollama x (Qwen) no Google Colab
+- **Agentes de IA locais** — LangGraph, PydanticAI, Agents SDK e CrewAI rodando com Ollama x (Qwen) em Google Colab
 - **Computação em nuvem OCI** - A Oracle Cloud VM Always Free al Infrastructure treinamento e execução de modelos de IA
 
   ## Business Intelligence (BI)
