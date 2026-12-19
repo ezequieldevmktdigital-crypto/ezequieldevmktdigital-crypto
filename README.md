@@ -12,7 +12,7 @@ Cibersegurança aplicada em agentes de IA, laboratórios práticos em Python —
 
 ## Top Langs
 
-![Top Langs](https://beautiful-github-homepage.vercel.app/api/top-langs/?username=ezequieldevmktdigital-crypto&layout=compact) ![global](https://www.bing.com/th/id/OGC.fed45e5fb45af08c714db10aeef989c0?r=0&o=7&pid=1.7&rm=3&rurl=https%3a%2f%2fmedia1.tenor.com%2fm%2fRY4yBEQbw_cAAAAC%2fcyber.gif&ehk=dS%2fUvPVklmzUf%2bTgwn60OKA%2bd%2fJ2Bs3Ob1IKCDQ0BRw%3d)
+![Top Langs](https://beautiful-github-homepage.vercel.app/api/top-langs/?username=ezequieldevmktdigital-crypto&layout=compact) ![global](https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExdjh3bGdxZzd2MzBoa2lqMTdidzZoMmZoZGpvODVrbWNreTUyYm8weiZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/QaMhVZVwOvDiw/giphy.webp)
 
 ## Em rotação 
 
