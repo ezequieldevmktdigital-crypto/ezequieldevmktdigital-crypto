@@ -20,18 +20,17 @@ Laboratórios aplicado em agentes de IA, em Python — agentes com modelo local,
 
   **Kalilinux** — laboratórios em Kali Linux, análise de rede com Nmap, Wireshark, TcpDump, Netcat e simulações defensivas
   
-  **AgentSecAI** — isolamento por cliente, travas determinísticas do modelo, defesa contra prompt injection e SQL gerado por IA
+  **DevSecOps** — isolamento por cliente, travas determinísticas do modelo, defesa contra prompt injection e SQL gerado por IA
   
   ---------
   ## Machine Learning
 
   **Autonomous Agents (LLMs), AI Generative, Agents AI**
 - **Agentes de IA locais** — LangGraph, PydanticAI, Agents SDK e CrewAI rodando com Ollama x (Qwen) em Google Colab
-- **Computação em nuvem OCI** - A Oracle Cloud VM Always Free al Infrastructure treinamento e execução de modelos de IA
 
   ## Business Intelligence (BI)
   **Big data & analytic cloud solutions**
-- **Aplicações empresariais SaaS** - Softwares de gestão Oracle Cloud at ERP, HCM e cliente/CX e NetSuite.
+- **Aplicações empresariais SaaS** - Softwares de gestão at ERP, HCM e cliente/CX e NetSuite.
 
 > [!NOTE]
 > Prompt orienta, código garante: nos meus projetos, a trava de segurança fica fora do modelo.
