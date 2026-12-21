@@ -29,7 +29,6 @@ Laboratórios aplicado em agentes de IA, em Python — agentes com modelo local,
 - **Agentes de IA locais** — LangGraph, PydanticAI, Agents SDK e CrewAI rodando com Ollama x (Qwen) em Google Colab
 
   ## Business Intelligence (BI)
-  **Big data & analytic**
 - **Aplicações empresariais SaaS** - Softwares de gestão at ERP, HCM e cliente/CX e NetSuite.
 
 > [!NOTE]
