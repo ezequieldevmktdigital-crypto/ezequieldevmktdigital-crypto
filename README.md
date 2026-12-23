@@ -18,9 +18,9 @@ Laboratórios aplicado em agentes de IA, em Python — agentes com modelo local,
 
 ## DevSecOps 
 
-  **Kalilinux** — laboratórios em Kali Linux, análise de rede com Nmap, Wireshark, TcpDump, Netcat e simulações defensivas
+  **Análise defensivas** — laboratórios em Kali Linux, análise de rede com Nmap, Wireshark, TcpDump, Netcat e simulações defensivas
   
-  **DevSecOps** — isolamento por cliente, travas determinísticas do modelo, defesa contra prompt injection e SQL gerado por IA
+  **Defesa em código** — isolamento por cliente, travas determinísticas do modelo, defesa contra prompt injection e SQL gerado por IA
   
   ---------
   ## Machine Learning
