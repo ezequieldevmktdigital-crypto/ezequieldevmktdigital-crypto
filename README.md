@@ -18,9 +18,9 @@ Laboratórios aplicado em agentes de IA, em Python & Google Colab — agentes co
 
 ## DevSecOps & CyberSec 
 
-  **Análise defensivas** — laboratórios em Kali Linux, análise de rede com Nmap, Wireshark, TcpDump, Netcat e simulações defensivas
+  **Auditoria de segurança forense** — laboratórios em Kali Linux, análise de rede com Nmap, Wireshark, TcpDump, Netcat e simulações defensivas
   
-  **Defesa em código** — isolamento por cliente, travas determinísticas do modelo, defesa contra prompt injection e SQL gerado por IA
+  **Programação defensiva** — isolamento por cliente, travas determinísticas do modelo, defesa contra prompt injection e SQL gerado por IA
   
   ---------
   ## Machine Learning
