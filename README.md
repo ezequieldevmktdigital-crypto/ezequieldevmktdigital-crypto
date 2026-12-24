@@ -30,7 +30,7 @@ Laboratórios aplicado em agentes de IA, em Python & Jupyter – agentes com mod
 
   ## Business Intelligence (BI)
    **Aplicações empresariais SaaS**
--  **Softwares de gestão** Agentes de código SaaS com TypeScript, Next.js e Supabase. 
+-  **Softwares de gestão** – Agentes de código SaaS com TypeScript, Next.js e Supabase. 
 
 > [!NOTE]
 > Prompt orienta, código garante: nos meus projetos, a trava de segurança fica fora do modelo.
