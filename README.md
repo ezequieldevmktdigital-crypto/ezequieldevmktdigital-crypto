@@ -1,6 +1,6 @@
 # bonjour cheri 🤖
 
-Laboratórios aplicado em agentes de IA, em Python & Google Colab — agentes com modelo local, defesas no código e segurança aplicada em ollama.
+Laboratórios aplicado em agentes de IA, em Python & Jupter — agentes com modelo local, defesas no código e segurança aplicada em ollama.
 
 ![Matrix](https://media.giphy.com/media/d2YYzi8hGe3EZkB2/giphy.gif)
 ---------
