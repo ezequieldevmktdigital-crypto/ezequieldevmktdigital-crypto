@@ -29,7 +29,7 @@ Laboratórios aplicado em agentes de IA, em Python & Jupyter – agentes com mod
 - **Agentes de IA locais** — LangGraph, PydanticAI, Agents SDK e CrewAI rodando com Ollama x Qwen >Google Colab
 
   ## Business Intelligence (BI)
--  **Aplicações empresariais SaaS**
+   **Aplicações empresariais SaaS**
 -  Softwares de gestão e agentes de código SaaS com TypeScript, Next.js e Supabase. 
 
 > [!NOTE]
